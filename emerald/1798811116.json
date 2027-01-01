@@ -1,0 +1,18 @@
+[
+ {
+  "datetime": 1798811116,
+  "type": "UNOFFICIAL",
+  "version": "24.0",
+  "files": [
+   {
+    "filename": "lineage-24.0-test_122_9-emerald-signed-ota.zip",
+    "os_patch_level": "2026-12-01",
+    "os_sdk_level": 37,
+    "ota_property_files": "payload_metadata.bin:4112:152812,payload.bin:4112:1762384961,payload_properties.txt:1762389131:156,apex_info.pb:1938:1514,care_map.pb:3499:566,metadata:69:691,metadata.pb:828:1062",
+    "sha256": "2505967d970fb33b258f9ef18f678163ef5c209ae9b491a4ec87ef22b35f6075",
+    "size": 1762392144,
+    "url": "https://github.com/RamDll/emerald-ota-test/releases/download/test_122_9/lineage-24.0-test_122_9-emerald-signed-ota.zip"
+   }
+  ]
+ }
+]
